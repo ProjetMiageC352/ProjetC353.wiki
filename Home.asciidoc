@@ -1,2 +1,2 @@
 
-[Nomenclature BD](https://sql.sh/1396-nom-table-colonne)
+https://sql.sh/1396-nom-table-colonne[Nomenclature BD]
